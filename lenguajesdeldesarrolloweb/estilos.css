@@ -1,0 +1,279 @@
+* {
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    background-color: #FAF0E8;
+}
+
+/*Cabecera de la página web*/
+header {
+    background-color: #FAD5AC;
+}
+header h1 {
+    color: #0A0A0A;
+    text-align: center; 
+}
+
+/*imagenes de las páginas*/
+.imagen {
+    width: 40%;
+    display: block;
+    margin: 0 auto;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+}
+.imagenes {
+    width: 30%;
+    display: block;
+    margin: 0 auto;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+}
+.imagen_index {
+    width: 40%;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 1);
+}
+#central {
+    text-align: center;
+}
+#img {
+    width: 20%;
+    display: block;
+    margin: 0 auto;
+    border-radius: 40px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+}
+
+/*Página principal Index (flex)*/
+.contenido_importante {
+    display: flex;
+    gap: 2rem;
+    padding: 2rem;
+    flex-wrap: wrap;
+}
+.contenido {
+    flex: 2;
+    background-color: #FFEABD;
+    padding: 1.5rem;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 1);
+}
+.importancia {
+    flex: 2;
+    background-color: #FFEABD;
+    padding: 1.5rem;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 1);
+}
+
+/*Página HTML (flex)*/
+.contend {
+    display: flex;
+    gap: 3rem;
+    padding: 2rem;
+    flex-wrap: wrap;
+}
+.ventajas {
+    flex: 2;
+    background-color: #FFEABD;
+    padding: 1.5em;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+}
+.aplicaciones {
+    flex: 2;
+    background-color: #FFEABD;
+    padding: 1.5em;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+}
+
+/*Título de etiquetas de la página de HTML*/
+#etiquetas {
+    text-align: center;
+}
+
+/*Primera sección de HTML*/
+.centrar_html{
+    text-align: center;
+}
+
+/*Página CSS (flex)*/
+.contenedor {
+    display: flex;
+    gap: 3rem;
+    padding: 2rem;
+    flex-wrap: wrap;
+}
+.title_css {
+    flex: 1;
+    background-color: #FFEABD;
+    padding: 1.5em;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+}
+.ventajas_css {
+    flex: 1;
+    background-color: #FFEABD;
+    padding: 1.5em;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+}
+.aplicaciones_css {
+    flex: 1;
+    background-color: #FFEABD;
+    padding: 1.5em;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+}
+
+/*Página de java (flex)*/
+.jaa_import {
+    display: flex;
+    gap: 2rem;
+    padding: 2rem;
+    flex-wrap: wrap;
+}
+.ventajas_java{
+    flex: 2;
+    background-color: #FFEABD;
+    padding: 1.5rem;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+}
+.aplicaciones_java {
+    flex: 2;
+    background-color: #FFEABD;
+    padding: 1.5rem;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+}
+
+/*Centralización del primer párrafo de la página de java*/
+.par_java {
+    text-align: center;
+}
+
+/*CSS para los links de las páginas*/
+nav ol {
+    list-style: none; 
+    padding: 0;
+    margin: 0; 
+    display: flex;                   
+    gap: 40px;                
+    justify-content: center;  
+    align-items: center;     
+}
+nav ol li a {
+    font-size: 1.5em;
+    color: blue;
+}
+nav ol li a:hover {
+    font-size: 2em;
+    color: #C20000;
+}
+
+/*hover para los títulos de las páginas*/
+#uno_html {
+    color: #FF0000;
+}
+#uno_html:hover {
+    color: blue;
+}
+#principal_css {
+    color: #FF0000;
+}
+#principal_css:hover{
+    color: blue;
+}
+#til_java {
+    text-align: center;
+    color: #FF0000;
+}
+#til_java:hover{
+    color: blue;
+}
+#roles{
+    color: #FF0000;
+    text-align: center;
+}
+#roles:hover {
+    color: blue;
+}
+
+/*CSS para la tabla de la página de roles*/
+table {
+    width: 50%;
+    border-collapse: collapse;
+    margin: 0 auto;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.8);
+}
+th, td {
+    border: solid 1px;
+    padding: 5px;
+    text-align: center;
+}
+th {
+    background-color: #F2AB27;
+    color: white;
+}
+
+/*CSS para el formulario para la página de roles*/
+form {
+    width: 30%;
+    margin: 30px;     
+    padding: 20px;
+    margin: 0 auto;
+    background-color: #FAC77A;
+    color: black;
+    border-radius: 8px;
+    box-shadow: 0 0 8px rgba(0, 0, 0, 0.8);
+}
+.central{
+    margin: 5px;
+    text-align: center;
+}
+h3, h4 {
+    margin: 5px;
+    text-align: left;
+}
+label {
+    font-weight: bold;
+    display: block;        
+    margin-bottom: 5px;
+}
+input[type="text"],
+input[type="email"],
+select,
+textarea {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 14px;
+}
+button {
+    width: 100%;
+    padding: 10px;
+    background-color: brown;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+}
+button:hover {
+    background-color: #4473c5;
+}
+
+/*footer*/
+.footer {
+    background-color: #FAD5AC;
+    color: black;
+    text-align: center;
+    padding: 1rem;
+    margin-top: 2rem;
+}
